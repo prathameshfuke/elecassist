@@ -1,7 +1,5 @@
 # ElecAssist
 
-![ElecAssist Banner](public/images/banner.png)
-
 ElecAssist is a production-grade interactive platform designed to educate users on the election process, timelines, and voting steps in the United States. It combines modern design with powerful AI capabilities to provide a seamless civic education experience.
 
 ## Overview
