@@ -52,6 +52,10 @@ body::before {
 
 a { color: var(--accent-indigo); text-decoration: none; transition: color 0.2s; }
 a:hover { color: var(--accent-blue); }
+a:focus-visible, button:focus-visible, input:focus-visible {
+  outline: 2px solid var(--accent-indigo);
+  outline-offset: 3px;
+}
 
 /* ─── Container ─── */
 .container { max-width: 1200px; margin: 0 auto; padding: 0 2rem; }

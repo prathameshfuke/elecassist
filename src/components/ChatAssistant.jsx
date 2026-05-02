@@ -92,8 +92,9 @@ const ChatAssistant = () => {
               onChange={(e) => setInput(e.target.value)}
               placeholder="How do I register to vote?"
               className="chat-input"
+              aria-label="Ask the AI election assistant"
             />
-            <button type="submit" className="btn btn-primary send-btn" disabled={isLoading}>
+            <button type="submit" className="btn btn-primary send-btn" disabled={isLoading} aria-label="Send message">
               <Send size={16} />
             </button>
           </form>

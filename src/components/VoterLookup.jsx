@@ -44,6 +44,7 @@ const VoterLookup = () => {
                 onChange={(e) => setAddress(e.target.value)}
                 placeholder="Enter a full US address..."
                 className="lookup-input"
+                aria-label="Full US address for polling place lookup"
               />
             </div>
             <button type="submit" className="btn btn-primary" disabled={isLoading}>
